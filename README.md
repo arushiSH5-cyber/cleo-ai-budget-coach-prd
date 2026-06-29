@@ -23,7 +23,7 @@ Notion · Figma · Miro · GitHub
 - Edge cases + GTM roadmap
 
 ## 🔗 Links
-- 📄 Full PRD: [Notion link - coming soon]
+- 📄 Full PRD: (https://app.notion.com/p/Project-1-Cleo-AI-Budget-Coach-PRD-38e33c62b70b808683c6f9d929694c6c?source=copy_link)]
 - 🎨 Wireframes: [Figma link - coming soon]
 
 ## 💼 Skills Demonstrated
