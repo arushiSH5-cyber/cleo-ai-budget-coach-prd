@@ -24,7 +24,7 @@ Notion · Figma · Miro · GitHub
 
 ## 🔗 Links
 - 📄 Full PRD: (https://app.notion.com/p/Project-1-Cleo-AI-Budget-Coach-PRD-38e33c62b70b808683c6f9d929694c6c?source=copy_link)]
-- 🎨 Wireframes: [Figma link - coming soon]
+- 🎨 Wireframes: (https://www.figma.com/proto/4r4YT36WOZ3JVbt2YOoBKL/Untitled?node-id=0-1&t=uzI4V2qxoZMlW2Wo-1)
 
 ## 💼 Skills Demonstrated
 PRD Writing · User Personas · JTBD · Success Metrics · AI Product Spec
